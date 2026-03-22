@@ -1,0 +1,45 @@
+               total        used        free      shared  buff/cache   available
+Mem:           957Mi       173Mi       185Mi       0.0Ki       597Mi       633Mi
+Swap:             0B          0B          0B
+               total        used        free      shared  buff/cache   available
+Mem:           957Mi       181Mi       166Mi       0.0Ki       609Mi       620Mi
+Swap:             0B          0B          0B
+[Fri Mar 20 13:17:04 UTC 2026]
+               total        used        free      shared  buff/cache   available
+Mem:           957Mi       179Mi       165Mi       0.0Ki       612Mi       621Mi
+Swap:             0B          0B          0B
+[Fri Mar 20 13:32:43 UTC 2026]
+               total        used        free      shared  buff/cache   available
+Mem:           957Mi       197Mi        84Mi       0.0Ki       675Mi       602Mi
+Swap:             0B          0B          0B
+[Fri Mar 20 18:00:01 UTC 2026]
+               total        used        free      shared  buff/cache   available
+Mem:           957Mi       178Mi        96Mi       0.0Ki       681Mi       621Mi
+Swap:             0B          0B          0B
+[Sun Mar 22 11:50:05 UTC 2026]
+               total        used        free      shared  buff/cache   available
+Mem:           957Mi       180Mi       361Mi       0.0Ki       415Mi       627Mi
+Swap:             0B          0B          0B
+[Sun Mar 22 12:00:01 UTC 2026]
+               total        used        free      shared  buff/cache   available
+Mem:           957Mi       200Mi        98Mi       0.0Ki       658Mi       605Mi
+Swap:             0B          0B          0B
+[Sun Mar 22 13:00:02 UTC 2026]
+               total        used        free      shared  buff/cache   available
+Mem:           957Mi       191Mi       103Mi       0.0Ki       661Mi       613Mi
+Swap:             0B          0B          0B
+[Sun Mar 22 13:51:46 UTC 2026]
+               total        used        free      shared  buff/cache   available
+Mem:           957Mi       175Mi       114Mi       0.0Ki       667Mi       630Mi
+Swap:             0B          0B          0B
+
+[Sun Mar 22 14:00:01 UTC 2026]
+               total        used        free      shared  buff/cache   available
+Mem:           957Mi       175Mi       113Mi       0.0Ki       668Mi       629Mi
+Swap:             0B          0B          0B
+
+[Sun Mar 22 15:00:01 UTC 2026]
+               total        used        free      shared  buff/cache   available
+Mem:           957Mi       176Mi       111Mi       0.0Ki       668Mi       629Mi
+Swap:             0B          0B          0B
+
